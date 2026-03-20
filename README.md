@@ -1,6 +1,6 @@
 # 💻 Programação de Computadores
 
-Repositório com todos os arquivos desenvolvidos durante a disciplina de **Programação de Computadores**, do curso de tecnologia da **UFU (Universidade Federal de Uberlândia)**. Os arquivos estão organizados por tema, tipo de atividade e nível de complexidade.
+Repositório com todos os arquivos desenvolvidos durante a disciplina de **Programação de Computadores**, do curso de Gestão da Informação da **UFU (Universidade Federal de Uberlândia)**. Os arquivos estão organizados por tema, tipo de atividade e nível de complexidade.
 
 ---
 
